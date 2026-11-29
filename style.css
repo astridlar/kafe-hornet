@@ -48,11 +48,20 @@ a {
   color: #b5502b;
 }
 
+img {
+  max-width: 100%;
+  height: auto;
+}
+
 a:hover {
   color: #8f3e20;
   text-decoration: none;
 }
 
+nav {
+  display: flex;
+  gap: 8px;
+}
 nav a {
   font-weight: bold;
   text-decoration: none;
@@ -64,7 +73,13 @@ button {
   display: inline-block;
 }
 
+.card-row {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
 .card {
+  flex: 1;
   max-width: 350px;
   background-color: #f1e8dc;
   padding: 8px 24px;
@@ -88,6 +103,7 @@ img {
   border-radius: 8px;
   text-decoration: none;
 }
+
 .button:hover {
   background-color: #8f3e20;
   color: white;
@@ -104,14 +120,56 @@ select,
 textarea {
   width: 50%;
   padding: 8px;
-  font-family: system-ui / Helvetica / Arial;
+  font-family: system-ui, Helvetica, Arial;
   font-size: 1rem;
   border: 1px solid #c9d1da;
   border-radius: 4px;
 }
 
 footer {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+  padding: 16px 24px;
+}
+footer div {
+  flex: 1;
 }
 
 header {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 0;
+  color: #2b2118;
+  background-color: #fbf7f2;
+}
+
+.content {
+  display: flex;
+  gap: 24px;
+  padding: 24px;
+}
+
+.text-box,
+.image-box {
+  flex: 1;
+}
+
+.image-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+@media (min-width: 700px) {
+  header,
+  .card-row,
+  footer {
+    flex-direction: row;
+  }
 }
