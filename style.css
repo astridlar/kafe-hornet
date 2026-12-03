@@ -29,18 +29,27 @@ body {
 }
 
 h1 {
-  font-size: 2.5rem;
-}
-
-h2 {
   font-size: 1.5rem;
 }
 
-h1,
 h2 {
+  font-size: 1.4rem;
+}
+
+h3 {
+  font-size: 1.2rem;
+}
+
+h4 {
+  font-weight: bold;
+}
+
+h1,
+h2,
+h3 {
   color: #2b2118;
   font-family: Georgia, serif;
-  line-height: 1.5rem;
+  line-height: 1.4rem;
 }
 
 a {
@@ -58,19 +67,27 @@ a:hover {
   text-decoration: none;
 }
 
+.menu-button {
+  padding: 8px 16px;
+  font-size: 1rem;
+  color: white;
+  background-color: #b5502b;
+  border: 0;
+  border-radius: 4px;
+}
+
 nav {
-  display: flex;
-  gap: 8px;
+  display: none;
+  width: 100%;
+}
+
+.open {
+  display: block;
 }
 nav a {
   font-weight: bold;
   text-decoration: none;
-}
-
-button {
-  background-color: #b5502b;
-  color: white;
-  display: inline-block;
+  padding: 10px;
 }
 
 .card-row {
@@ -80,31 +97,64 @@ button {
 }
 .card {
   flex: 1;
-  max-width: 350px;
-  background-color: #f1e8dc;
+  max-width: 100%;
+  background-color: #ffffff;
   padding: 8px 24px;
   border: 1px solid #e6dccf;
   border-radius: 12px;
   margin: 24px 0;
+  margin-bottom: 24px;
+}
+
+.card img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  display: block;
 }
 .card--wide {
   max-width: 1100px;
   margin: 0 auto;
+  margin-bottom: 24px;
 }
+.menu-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1100px;
+  margin: 0 auto;
+  margin-bottom: 24px;
+  border-bottom: 1px solid #2b2118;
+}
+.menu-title {
+  margin: 0px auto;
+}
+
+.menu-description {
+  margin: 0 auto;
+  font-weight: lighter;
+}
+.menu-price {
+  color: #b5502b;
+}
+
 img {
   width: 100%;
   border-radius: 8px;
 }
 
-.button {
+.button,
+.send-button {
   background-color: #b5502b;
   color: white;
   padding: 12px 24px;
   border-radius: 8px;
   text-decoration: none;
+  margin-top: 100px;
 }
 
-.button:hover {
+.button:hover,
+.send-button:hover {
   background-color: #8f3e20;
   color: white;
 }
@@ -116,31 +166,18 @@ label {
 }
 
 input,
-select,
 textarea {
-  width: 50%;
-  padding: 8px;
-  font-family: system-ui, Helvetica, Arial;
-  font-size: 1rem;
-  border: 1px solid #c9d1da;
-  border-radius: 4px;
-}
-
-footer {
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  align-items: center;
-  gap: 24px;
-  padding: 16px 24px;
-}
-footer div {
-  flex: 1;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px;
+  border: 1px solid #e6dccf;
+  border-radius: 8px;
 }
 
 header {
   display: flex;
-  flex-direction: column;
+  flex-wrap: wrap;
+  gap: 8px;
   justify-content: space-between;
   align-items: center;
   padding: 10px 0;
@@ -151,7 +188,6 @@ header {
 .content {
   display: flex;
   gap: 24px;
-  padding: 24px;
 }
 
 .text-box,
@@ -161,7 +197,6 @@ header {
 
 .image-box img {
   width: 100%;
-  height: 100%;
   object-fit: cover;
   display: block;
 }
@@ -169,7 +204,100 @@ header {
 @media (min-width: 700px) {
   header,
   .card-row,
-  footer {
+  .card {
     flex-direction: row;
   }
+  .menu-button {
+    display: none;
+  }
+
+  nav {
+    display: block;
+    width: auto;
+  }
+
+  nav a {
+    display: inline-block;
+  }
+}
+
+@media (max-width: 699px) {
+  .card {
+    max-width: 100%;
+  }
+}
+@media (max-width: 699px) {
+  .content {
+    flex-direction: column;
+  }
+}
+@media (max-width: 699px) {
+  .booking-page {
+    flex-direction: column;
+    gap: 20px;
+  }
+}
+footer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 24px;
+  padding: 16px 24px;
+  background-color: #f1e8dc;
+  color: #2b2118;
+  margin: auto;
+}
+
+footer div {
+  flex: none;
+}
+
+@media (min-width: 700px) {
+  footer {
+    flex-direction: row;
+    justify-content: space-around;
+  }
+
+  footer div {
+    flex: 1;
+  }
+}
+
+.error-message {
+  color: #c0392b;
+  font-weight: bold;
+}
+
+.hidden {
+  display: none;
+}
+
+.confirmation {
+  max-width: 36rem;
+  padding: 16px 24px;
+  background-color: #ffffff;
+  border: 2px solid #5e7f5a;
+  border-radius: 8px;
+}
+
+.booking-page {
+  display: flex;
+  justify-content: space-between;
+  gap: 0px 50px;
+}
+
+.booking-form {
+  flex: 2;
+}
+
+.card-bra {
+  flex: 1;
+  max-width: 100%;
+  background-color: #f1e8dc;
+  padding: 8px 24px;
+  border: 1px solid #e6dccf;
+  border-radius: 12px;
+  margin: 24px 0;
+  margin-bottom: 24px;
 }

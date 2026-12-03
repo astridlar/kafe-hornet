@@ -6,75 +6,151 @@
     <title>Kafé Hörnet - Meny</title>
     <link rel="stylesheet" href="style.css" />
   </head>
-  <header>
-    <h1>Kafé Hörnet</h1>
-    <nav>
-      <a href="index.html">Start</a>
-      <a href="meny.html">Meny</a>
-      <a href="boka.html">Boka bord</a>
-    </nav>
-  </header>
   <body>
+    <header>
+      <h1>Kafé Hörnet</h1>
+      <button class="menu-button" aria-expanded="false">Meny</button>
+      <nav>
+        <a href="index.html">Start</a>
+        <a href="meny.html">Meny</a>
+        <a href="boka.html">Boka bord</a>
+      </nav>
+    </header>
     <main>
       <h2>Meny</h2>
-      <p>Allt bakas på plats samma dag!</p>
+      <p>
+        Allt bakas på plats samma dag. Säg till om du har en allergi så hjälper
+        vi dig.
+      </p>
       <h3>Kaffe</h3>
-      <p>
-        Bryggkaffe – Dagens bryggning från Järna Rosteri. Påtår ingår. -
-        <strong>35 kr</strong>
-      </p>
-      <p>Espresso – Dubbel. – <strong>32 kr</strong></p>
-      <p>Cappuccino – Espresso, mjölk, mjölkskum. – <strong>45 kr</strong></p>
-      <p>Latte – Dubbel espresso och skummad mjölk. – <strong>49 kr</strong></p>
-      <p>
-        Chai latte (vegansk) – Kryddigt te med havremjölk. –
-        <strong>49 kr</strong>
-      </p>
+      <article class="menu-card">
+        <div>
+          <h4 class="menu-title">Bryggkaffe</h4>
+          <p class="menu-description">
+            Dagens bryggning från Järna Rosteri. Påtår ingår.
+          </p>
+        </div>
+        <div class="menu-price"><strong>35 kr</strong></div>
+      </article>
+      <article class="menu-card">
+        <div>
+          <h4 class="menu-title">Espresso</h4>
+          <p class="menu-description">Dubbel.</p>
+        </div>
+        <div class="menu-price"><strong>32 kr</strong></div>
+      </article>
+      <article class="menu-card">
+        <div>
+          <h4 class="menu-title">Cappuccino</h4>
+          <p class="menu-description">Espresso, mjölk, mjölkskum.</p>
+        </div>
+        <div class="menu-price"><strong>45 kr</strong></div>
+      </article>
+      <article class="menu-card">
+        <div>
+          <h4 class="menu-title">Latte</h4>
+          <p class="menu-description">Dubbel espresso och skummad mjölk.</p>
+        </div>
+        <div class="menu-price"><strong>49 kr</strong></div>
+      </article>
+      <article class="menu-card">
+        <div>
+          <h4 class="menu-title">Chai latte (vegansk)</h4>
+          <p class="menu-description">Kryddigt te med havremjölk.</p>
+        </div>
+        <div class="menu-price"><strong>49 kr</strong></div>
+      </article>
       <h3>Bakat</h3>
-      <p>
-        Kanelbulle – Kardemumma i degen, pärlsocker på toppen. –
-        <strong>38 kr</strong>
-      </p>
-      <p>Kardemummabulle – Vår mest sålda. – <strong>38 kr</strong></p>
-      <p>
-        Morotskaka (vegansk) – Med frosting på cashew. – <strong>45 kr</strong>
-      </p>
-      <p>Chokladboll – Klassikern, rullad i kokos. – <strong>25 kr</strong></p>
-      <p>
-        Surdegsmacka – Rostad, med västerbottenost och picklad rödlök. –
-        <strong>75 kr</strong>
-      </p>
+      <article class="menu-card">
+        <div>
+          <h4 class="menu-title">Kanelbulle</h4>
+          <p class="menu-description">
+            Kardemumma i degen, pärlsocker på toppen.
+          </p>
+        </div>
+        <div class="menu-price"><strong>38 kr</strong></div>
+      </article>
+      <article class="menu-card">
+        <div>
+          <h4 class="menu-title">Kardemummabulle</h4>
+          <p class="menu-description">Vår mest sålda.</p>
+        </div>
+        <div class="menu-price"><strong>38 kr</strong></div>
+      </article>
+      <article class="menu-card">
+        <div>
+          <h4 class="menu-title">Morotskaka (vegansk)</h4>
+          <p class="menu-description">Med frosting på cashew.</p>
+        </div>
+        <div class="menu-price"><strong>45 kr</strong></div>
+      </article>
+      <article class="menu-card">
+        <div>
+          <h4 class="menu-title">Chokladboll</h4>
+          <p class="menu-description">Klassikern, rullad i kokos.</p>
+        </div>
+        <div class="menu-price"><strong>25 kr</strong></div>
+      </article>
+      <article class="menu-card">
+        <div>
+          <h4 class="menu-title">Surdegsmacka</h4>
+          <p class="menu-description">
+            Rostad, med västerbottenost och picklad rödlök.
+          </p>
+        </div>
+        <div class="menu-price"><strong>75 kr</strong></div>
+      </article>
       <h3>Lunch</h3>
       <p>Serveras 11:00-14:00.</p>
-      <p>
-        Dagens soppa (vegansk) – Byts varje dag, alltid med bröd. –
-        <strong>115 kr</strong>
-      </p>
-      <p>
-        Sallad med halloumi – Rostade rotfrukter, linser, citronvinägrett. –
-        <strong>129 kr</strong>
-      </p>
-      <p>
-        Toast Hörnet – Skinka, ost, senapskräm. Serveras med liten sallad. –
-        <strong>109 kr</strong>
-      </p>
-      <p>Dagens paj – Fråga i disken. – <strong>119 kr</strong></p>
+      <article class="menu-card">
+        <div>
+          <h4 class="menu-title">Dagens soppa (vegansk)</h4>
+          <p class="menu-description">Byts varje dag, alltid med bröd.</p>
+        </div>
+        <div class="menu-price"><strong>115 kr</strong></div>
+      </article>
+      <article class="menu-card">
+        <div>
+          <h4 class="menu-title">Sallad med halloumi</h4>
+          <p class="menu-description">
+            Rostade rotfrukter, linser, citronvinägrett.
+          </p>
+        </div>
+        <div class="menu-price"><strong>129 kr</strong></div>
+      </article>
+      <article class="menu-card">
+        <div>
+          <h4 class="menu-title">Toast Hörnet</h4>
+          <p class="menu-description">
+            Skinka, ost, senapskräm. Serveras med liten sallad.
+          </p>
+        </div>
+        <div class="menu-price"><strong>119 kr</strong></div>
+      </article>
+      <article class="menu-card">
+        <div>
+          <h4 class="menu-title">Dagens paj</h4>
+          <p class="menu-description">Fråga i disken.</p>
+        </div>
+        <div class="menu-price"><strong>119 kr</strong></div>
+      </article>
     </main>
     <footer>
       <div>
         <h4>Hitta hit</h4>
-        <p>Hörngatan 12, 118 65 Stockholm. Två minuter från Mariatorget.</p>
+        <p>
+          Hörngatan 12, 118 65 Stockholm.<br />Två minuter från Mariatorget.<br />
+        </p>
       </div>
       <div>
         <h4>Öppettider</h4>
-        <p>Måndag–fredag 07.30–18.00</p>
-        <p>Lördag-söndag 09.00–17.00</p>
+        <p>Måndag–fredag 07.30–18.00<br />Lördag-söndag 09.00–17.00<br /></p>
       </div>
       <div>
         <h4>Kontakt</h4>
-        <p>hej@kafehornet.example</p>
-        <p>08-123 456 78</p>
+        <p>hej@kafehornet.example<br />08-123 456 78<br /></p>
       </div>
     </footer>
+    <script src="script.js"></script>
   </body>
 </html>
