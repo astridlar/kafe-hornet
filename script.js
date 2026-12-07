@@ -1,6 +1,6 @@
 // Skript för Kafé Hörnet
 
-console.log("Hej nu kör vi?");
+console.log("Hej nu kör vi!");
 
 const menuButton = document.querySelector(".menu-button");
 const nav = document.querySelector("nav");
