@@ -34,6 +34,8 @@ const countError = document.querySelector("#count-error");
 const confirmation = document.querySelector("#confirmation");
 const confirmationError = document.querySelector("#confirmation-error");
 
+const bookingComplete = document.querySelector("#booking-complete");
+
 form.addEventListener("submit", function (event) {
   event.preventDefault();
 
@@ -72,7 +74,7 @@ form.addEventListener("submit", function (event) {
   } else {
     dateError.classList.add("hidden");
   }
-  //Allt ovan FUNKAR! Allt under detta behöver kontrolleras;
+
   if (allOk) {
     confirmation.textContent =
       "Tack för din bokning " +
@@ -81,6 +83,7 @@ form.addEventListener("submit", function (event) {
       emailInput.value +
       ". Välkomna!";
     confirmation.classList.remove("hidden");
+    bookingComplete.classList.add("hidden");
   } else {
     confirmation.classList.add("hidden");
   }

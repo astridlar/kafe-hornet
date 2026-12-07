@@ -21,52 +21,54 @@
       <section>
         <div class="booking-page">
           <div class="booking-form">
-            <h2>Boka bord</h2>
-            <p>
-              Fyll i formuläret så bekräftar vi via e-post inom en timme under
-              öppettid. Sällskap över 8 personer: ring oss.
-            </p>
-            <form id="booking-form" novalidate>
-              <div>
-                <label for="name">Namn</label>
-                <input type="text" id="name" required />
-                <p class="error-message hidden" id="name-error">
-                  Skriv ditt namn.
-                </p>
-              </div>
-              <label for="email">E-mail</label>
-              <input type="email" id="email" required />
-              <p class="error-message hidden" id="email-error">
-                Skriv en korrekt e-mail, kom ihåg @.
-              </p>
-              <div>
-                <label for="date">Önskad dag</label>
-                <input type="date" id="date" required />
-                <p class="error-message hidden" id="date-error">
-                  Välj ett datum.
-                </p>
-              </div>
-              <label for="time">Tid</label>
-              <input type="time" id="time" required />
-              <p class="error-message hidden" id="time-error">Välj en tid.</p>
-              <div>
-                <label for="count">Antal personer</label>
-                <input type="number" id="count" required />
-                <p class="error-message hidden" id="count-error">
-                  Ange mellan 1 till 8 personer. Vid större sällskap, ring till
-                  oss på 08-123 456 78.
-                </p>
-              </div>
-              <div>
-                <label for="description">Meddelande (frivilligt)</label>
-                <textarea id="description"></textarea>
-              </div>
+            <div class="booking-complete" id="booking-complete">
+              <h2>Boka bord</h2>
               <p>
-                <button type="submit" class="send-button">
-                  Skicka bokning
-                </button>
+                Fyll i formuläret så bekräftar vi via e-post inom en timme under
+                öppettid. Sällskap över 8 personer: ring oss.
               </p>
-            </form>
+              <form id="booking-form" novalidate>
+                <div>
+                  <label for="name">Namn</label>
+                  <input type="text" id="name" required />
+                  <p class="error-message hidden" id="name-error">
+                    Skriv ditt namn.
+                  </p>
+                </div>
+                <label for="email">E-mail</label>
+                <input type="email" id="email" required />
+                <p class="error-message hidden" id="email-error">
+                  Skriv en korrekt e-mail, kom ihåg @.
+                </p>
+                <div>
+                  <label for="date">Önskad dag</label>
+                  <input type="date" id="date" required />
+                  <p class="error-message hidden" id="date-error">
+                    Välj ett datum.
+                  </p>
+                </div>
+                <label for="time">Tid</label>
+                <input type="time" id="time" required />
+                <p class="error-message hidden" id="time-error">Välj en tid.</p>
+                <div>
+                  <label for="count">Antal personer</label>
+                  <input type="number" id="count" required />
+                  <p class="error-message hidden" id="count-error">
+                    Ange mellan 1 till 8 personer. Vid större sällskap, ring
+                    till oss på 08-123 456 78.
+                  </p>
+                </div>
+                <div>
+                  <label for="description">Meddelande (frivilligt)</label>
+                  <textarea id="description"></textarea>
+                </div>
+                <p>
+                  <button type="submit" class="send-button">
+                    Skicka bokning
+                  </button>
+                </p>
+              </form>
+            </div>
           </div>
           <p id="confirmation" class="confirmation hidden"></p>
           <div class="card-bra">
