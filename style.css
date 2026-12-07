@@ -199,12 +199,6 @@ header {
 .image-box {
   flex: 1;
 }
-.card-bra {
-  flex: 1;
-}
-.booking-form {
-  flex: 2;
-}
 
 footer {
   display: flex;
@@ -216,35 +210,6 @@ footer {
   background-color: #f1e8dc;
   color: #2b2118;
   margin: auto;
-}
-/*  kolla varför det inte fungerar med header, booking eller footer*/
-
-@media (min-width: 700px) {
-  header,
-  .card-row,
-  .card-bra,
-  .card,
-  .content,
-  .footer-info,
-  footer,
-  .booking-page,
-  .booking-form {
-    flex-direction: row;
-    justify-content: space-between;
-    align-items: center;
-  }
-  .menu-button {
-    display: none;
-  }
-
-  nav {
-    display: block;
-    width: auto;
-  }
-
-  nav a {
-    display: inline-block;
-  }
 }
 
 .error-message {
@@ -272,4 +237,32 @@ footer {
   border-radius: 12px;
   margin: 24px 0;
   margin-bottom: 24px;
+}
+
+@media (min-width: 700px) {
+  header,
+  .card-row,
+  .card-bra,
+  .card,
+  .content,
+  .footer-info,
+  footer,
+  .booking-page,
+  .booking-form {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .menu-button {
+    display: none;
+  }
+
+  nav {
+    display: block;
+    width: auto;
+  }
+
+  nav a {
+    display: inline-block;
+  }
 }
